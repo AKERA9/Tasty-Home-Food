@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Home Food | Homemade Taste, Delivered Fresh</title>
+    <meta name="description" content="Fresh, hygienic, and affordable homemade food delivered to your door. Best home-style meals, thalis, and more.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-utensils"></i> Tasty Home Food
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Why Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact" class="btn btn-primary">Order Now</a>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero_food.png" alt="Delicious Indian Thali" class="hero-img">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Fresh â€¢ Hygienic â€¢ Affordable</span>
+                <h1 class="animate-text">Homemade Taste,<br>Delivered Fresh</h1>
+                <p>Experience the authentic taste of home with our daily fresh meals. Prepared with love and the finest ingredients.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/919818691398" target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</a>
+                    <a href="#menu" class="btn btn-outline">View Menu</a>
+                </div>
+            </div>
+        </div>
+        <!-- Floating food particles can be CSS icons or small images -->
+        <div class="floating-elements">
+            <i class="fa-solid fa-leaf float-1"></i>
+            <i class="fa-solid fa-pepper-hot float-2"></i>
+            <i class="fa-solid fa-seedling float-3"></i>
+        </div>
+    </section>
+
+    <!-- Special Offers Banner -->
+    <div class="offers-banner">
+        <div class="marquee">
+            <span>ðŸŽ‰ Get 20% OFF on First Order!</span>
+            <span>ðŸšš Free Delivery Above &#8377;499!</span>
+            <span>ðŸŽ‰ Get 20% OFF on First Order!</span>
+            <span>ðŸšš Free Delivery Above &#8377;499!</span>
+            <span>ðŸŽ‰ Get 20% OFF on First Order!</span>
+            <span>ðŸšš Free Delivery Above &#8377;499!</span>
+        </div>
+    </div>
+
+    <!-- Carousel Section -->
+    <section class="section carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Special Meals</h2>
+                <p>Handpicked home-style favorites just for you</p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <img src="images/home_thali.png" alt="Fresh Home Style Thali">
+                        <div class="slide-content">
+                            <h3>Fresh Home Style Thali</h3>
+                            <p>Complete meal with roti, dal, sabzi, rice, and salad.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/paneer_special.png" alt="Paneer Special">
+                        <div class="slide-content">
+                            <h3>Paneer Special</h3>
+                            <p>Rich and creamy Paneer Butter Masala with soft naan.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/veg_biryani.png" alt="Veg Biryani">
+                        <div class="slide-content">
+                            <h3>Veg Biryani</h3>
+                            <p>Aromatic basmati rice cooked with fresh veggies and spices.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/dal_makhani.png" alt="Dal Makhani & Naan">
+                        <div class="slide-content">
+                            <h3>Dal Makhani & Naan</h3>
+                            <p>Slow-cooked creamy dal makhani paired with garlic naan.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/south_indian.png" alt="South Indian Combo">
+                        <div class="slide-content">
+                            <h3>South Indian Combo</h3>
+                            <p>Authentic dosa, idli, vada with sambar and chutneys.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/healthy_meal.png" alt="Healthy Meal Box">
+                        <div class="slide-content">
+                            <h3>Healthy Meal Box</h3>
+                            <p>Nutritious quinoa, grilled paneer, and fresh greens.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3 class="counter" data-target="5000">0</h3>
+                <span>+</span>
+                <p>Orders Delivered</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="1000">0</h3>
+                <span>+</span>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="4.8">0</h3>
+                <p>Average Rating</p>
+            </div>
+            <div class="stat-item">
+                <h3>24x7</h3>
+                <p>WhatsApp Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Menu</h2>
+                <p>Our customers' most loved dishes</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card reveal">
+                    <div class="menu-img-wrap">
+                        <img src="images/home_thali.png" alt="Deluxe Thali">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Deluxe Thali</h3>
+                        <p>3 Roti, Rice, Dal Fry, Seasonal Veg, Salad & Pickle</p>
+                        <div class="menu-bottom">
+                            <span class="price">&#8377;120</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn" data-name="Deluxe Thali" data-price="120">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card reveal" style="transition-delay: 0.1s">
+                    <div class="menu-img-wrap">
+                        <img src="images/paneer_special.png" alt="Paneer Meal">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Paneer Meal</h3>
+                        <p>Paneer Butter Masala, 2 Butter Naan, Jeera Rice</p>
+                        <div class="menu-bottom">
+                            <span class="price">&#8377;160</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn" data-name="Paneer Meal" data-price="160">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card reveal" style="transition-delay: 0.2s">
+                    <div class="menu-img-wrap">
+                        <img src="images/veg_biryani.png" alt="Premium Veg Biryani">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Premium Veg Biryani</h3>
+                        <p>Authentic Dum Biryani served with fresh Raita</p>
+                        <div class="menu-bottom">
+                            <span class="price">&#8377;140</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn" data-name="Premium Veg Biryani" data-price="140">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card reveal" style="transition-delay: 0.3s">
+                    <div class="menu-img-wrap">
+                        <img src="images/dal_makhani.png" alt="Dal Makhani Combo">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Dal Makhani Combo</h3>
+                        <p>Rich Dal Makhani, 2 Laccha Paratha, Salad</p>
+                        <div class="menu-bottom">
+                            <span class="price">&#8377;130</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn" data-name="Dal Makhani Combo" data-price="130">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card reveal" style="transition-delay: 0.4s">
+                    <div class="menu-img-wrap">
+                        <img src="images/south_indian.png" alt="South Indian Combo">
+                    </div>
+                    <div class="menu-info">
+                        <h3>South Indian Combo</h3>
+                        <p>Authentic Dosa, Idli, Vada with Sambar and Chutneys</p>
+                        <div class="menu-bottom">
+                            <span class="price">&#8377;110</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn" data-name="South Indian Combo" data-price="110">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card reveal" style="transition-delay: 0.5s">
+                    <div class="menu-img-wrap">
+                        <img src="images/healthy_meal.png" alt="Healthy Meal Box">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Healthy Meal Box</h3>
+                        <p>Nutritious Quinoa, Grilled Paneer, and Fresh Greens</p>
+                        <div class="menu-bottom">
+                            <span class="price">&#8377;150</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn" data-name="Healthy Meal Box" data-price="150">Add <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="section reviews-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer Reviews</h2>
+                <p>What our food family says about us</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best homemade food in the city. The hygiene and packaging are just outstanding!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">R</div>
+                        <div class="reviewer-info">
+                            <h4>Rahul Sharma</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal" style="transition-delay: 0.1s">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Fresh, tasty and affordable. I order my daily lunch from here and they never disappoint."</p>
+                    <div class="reviewer">
+                        <div class="avatar">P</div>
+                        <div class="reviewer-info">
+                            <h4>Priya Patel</h4>
+                            <span>Corporate Employee</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal" style="transition-delay: 0.2s">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Feels just like home. Reminds me of my mother's cooking. Highly recommended!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">A</div>
+                        <div class="reviewer-info">
+                            <h4>Amit Kumar</h4>
+                            <span>Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Food Gallery</h2>
+                <p>A glimpse into our kitchen's magic</p>
+            </div>
+            <div class="gallery-masonry">
+                <div class="gallery-item reveal"><img src="images/home_thali.png" alt="Gallery Image 1"></div>
+                <div class="gallery-item reveal" style="transition-delay: 0.1s"><img src="images/paneer_special.png" alt="Gallery Image 2"></div>
+                <div class="gallery-item reveal" style="transition-delay: 0.2s"><img src="images/veg_biryani.png" alt="Gallery Image 3"></div>
+                <div class="gallery-item reveal" style="transition-delay: 0.3s"><img src="images/dal_makhani.png" alt="Gallery Image 4"></div>
+                <div class="gallery-item reveal" style="transition-delay: 0.4s"><img src="images/south_indian.png" alt="Gallery Image 5"></div>
+                <div class="gallery-item reveal" style="transition-delay: 0.5s"><img src="images/healthy_meal.png" alt="Gallery Image 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="about" class="section why-us bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Us</h2>
+                <p>We bring the comfort of home straight to your table</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="icon-box"><i class="fa-solid fa-carrot"></i></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use only the freshest, high-quality ingredients sourced daily.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.1s">
+                    <div class="icon-box"><i class="fa-solid fa-house"></i></div>
+                    <h3>Home Style Taste</h3>
+                    <p>Authentic recipes cooked with motherly love and care.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.2s">
+                    <div class="icon-box"><i class="fa-solid fa-hands-bubbles"></i></div>
+                    <h3>Hygienic Preparation</h3>
+                    <p>Strict hygiene standards maintained in our modern kitchen.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.3s">
+                    <div class="icon-box"><i class="fa-solid fa-motorcycle"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot and fresh meals delivered straight to your doorstep.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.4s">
+                    <div class="icon-box"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Premium quality food at pocket-friendly daily prices.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.5s">
+                    <div class="icon-box"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h3>Daily Fresh Meals</h3>
+                    <p>New exciting menus every day so you never get bored.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section bg-light">
+        <div class="container">
+            <div class="contact-card glass-panel">
+                <div class="contact-info">
+                    <h2>Ready to Order?</h2>
+                    <p>Craving home-cooked food? Get in touch with us and we'll deliver it hot and fresh.</p>
+                    <div class="business-details">
+                        <h3>Tasty Home Food</h3>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 98186 91398</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Delivery Time: 11:00 AM - 10:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <a href="tel:+919818691398" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call Now</a>
+                        <a href="https://wa.me/919818691398" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919818691398" class="floating-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-utensils"></i> Tasty Home Food
+                </a>
+                <p>Premium home-style food delivery. Fresh ingredients, hygienic preparation, and the comfort of home in every bite.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">Why Choose Us</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#reviews">Testimonials</a>
+            </div>
+            <div class="footer-social">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tasty Home Food. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Loading Animation -->
+    <div class="loader-wrapper">
+        <div class="loader">
+            <i class="fa-solid fa-bowl-food fa-bounce"></i>
+            <h2 class="loader-text">Tasty Home Food</h2>
+        </div>
+    </div>
+
+
+    <!-- Floating Cart Icon -->
+    <div class="floating-cart" id="floatingCart">
+        <i class="fa-solid fa-shopping-cart"></i>
+        <span class="cart-badge" id="cartBadge">0</span>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal-overlay" id="cartModalOverlay">
+        <div class="cart-modal">
+            <div class="cart-modal-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart" id="closeCart"><i class="fa-solid fa-times"></i></button>
+            </div>
+            <div class="cart-modal-body" id="cartItems">
+                <!-- Items will be injected here -->
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">&#8377;0</span>
+                </div>
+                <button class="btn btn-whatsapp w-100" id="checkoutBtn">
+                    <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
